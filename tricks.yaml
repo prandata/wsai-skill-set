@@ -395,7 +395,7 @@ tricks:
   how: api.github.com/repos/pallets/click
   you_get: Stars (17,805), creation date, everything
   status: verified
-  checked: '2026-12-20'
+  checked: '2026-12-22'
   evidence: yes, 30 Oct, curl 200
   sign_in: no (60 requests/hr)
   novelty: known
@@ -406,7 +406,6 @@ tricks:
   title: Get a repo as JSON
   try: api.github.com/repos/pallets/click
   reader: Stars, dates, licence and more, ready for a script.
-  last_fail: 2026-12-22 HTTP 403
 - id: T24
   name: Notebook in Colab
   category: notebooks-and-packages
