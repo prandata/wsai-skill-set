@@ -116,7 +116,7 @@ tricks:
   category: feed-your-ai
   how: github.com -> gitpodcast.com/pallets/click
   you_get: An audio podcast about the repo
-  status: partial
+  status: broken
   checked: '2026-12-27'
   evidence: partial, 30 Oct, curl 200 page; audio generation not run
   sign_in: unclear

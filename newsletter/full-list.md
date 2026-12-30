@@ -151,7 +151,6 @@ Already in your browser. Nothing to install.
 
 These load, but we have not seen the full result work yet. They join the list once we have:
 
-- **Turn a repo into a podcast:** `gitpodcast.com/pallets/click`
 - **Run a JS repo in the browser:** `stackblitz.com/github/vitejs/vite`
 - **Search code with Sourcegraph:** `sourcegraph.com/github.com/pallets/click`
 - **See an npm dependency graph:** `npmgraph.js.org/?q=react`
